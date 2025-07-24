@@ -9,3 +9,5 @@
 
 ## how to create a dialog that lead into a dialog
 `/data modify storage dialog:characters Name set value [{dialog:"Text!",dialog_type:"basic_next",id:"SampleID",next:{name:"Name",id:"NextID"}}]`
+## how to open a dialog
+`/function dialog:control/enter_dialog {name:"Name",id:"SampleID"}`
