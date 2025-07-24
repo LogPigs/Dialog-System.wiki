@@ -15,4 +15,5 @@
 this is most useful with axiom
 
 w is the width of the interaction and h is the height
+
 `/function npc_dialog:admin/summon_interaction {name:"name",id:"SampleID",w:"1",h:"1"}`
