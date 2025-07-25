@@ -9,6 +9,10 @@
 
 ## how to create a dialog that lead into a dialog
 `/data modify storage dialog:characters Name set value [{dialog:"Text!",dialog_type:"basic_next",id:"SampleID",next:{name:"Name",id:"NextID"}}]`
+
+## to add more dialog
+`/data modify storage dialog:characters Name append value {dialog:"Text!",dialog_type:"basic",id:"NextID"}`
+
 ## how to open a dialog
 `/function dialog:control/enter_dialog {name:"Name",id:"SampleID"}`
 ## how to create a interation entity that opens a dialog
