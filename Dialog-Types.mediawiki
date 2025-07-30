@@ -1,6 +1,6 @@
 == Table of dialog types ==
-{| class="wikitable" 
-|-
+{| class="wikitable" style="text-align:center; vertical-align:middle;"
+|- style="font-weight:bold;"
 ! Type
 ! Note
 |-
@@ -16,3 +16,33 @@
 | logic/command
 | runs command then ends dialog
 |}
+
+== basic ==
+* <code>id</code>: String
+* <code>dialog_type</code>: any dialog type
+* <code>dialog</code>: String
+
+== basic_next ==
+* <code>id</code>: String
+* <code>dialog_type</code>: any dialog type
+* <code>dialog</code>: String
+* <code>next</code>: NBT Compound 
+**<code>name</code>: String
+**<code>id</code>: Sting
+
+== choice ==
+* <code>id</code>: String
+* <code>dialog_type</code>: dialog type
+* <code>dialog</code>: String
+* <code>options</code>: NBT Compound 
+**<code>1</code>: NBT Compound
+*** <code>dialog</code>: String
+*** <code>next</code>: NBT Compound 
+****<code>name</code>: String
+****<code>id</code>: Sting
+**<code>2</code>: NBT Compound
+*** <code>dialog</code>: String
+*** <code>next</code>: NBT Compound 
+****<code>name</code>: String
+****<code>id</code>: Sting
+**<code>...</code>
