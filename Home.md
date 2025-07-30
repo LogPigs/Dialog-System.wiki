@@ -15,6 +15,7 @@
 
 ## how to open a dialog
 `/function dialog:control/enter_dialog {name:"Name",id:"SampleID"}`
+
 ## how to create a interation entity that opens a dialog
 this is most useful with axiom
 
