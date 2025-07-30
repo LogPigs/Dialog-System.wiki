@@ -1,0 +1,18 @@
+== Table of dialog types ==
+{| class="wikitable" 
+|-
+! Type
+! Note
+|-
+| basic
+| displays text then ends dialog
+|-
+| basic_next
+| displays text then changes dialog
+|-
+| choice
+| displays text and list of options
+|-
+| logic/command
+| runs command then ends dialog
+|}
