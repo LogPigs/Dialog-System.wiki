@@ -1,6 +1,5 @@
 # Welcome to the Dialog-System wiki!
 
-
 ## how to create a basic dialog
 `/data modify storage dialog:characters Name set value [{dialog:"Text!",dialog_type:"basic",id:"SampleID"}]`
 
@@ -13,3 +12,4 @@
 ## to add more dialog
 `/data modify storage dialog:characters Name append value {dialog:"Text!",dialog_type:"basic",id:"NextID"}`
 
+## how to create choice dialog
