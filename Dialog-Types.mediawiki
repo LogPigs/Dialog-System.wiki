@@ -46,3 +46,16 @@
 ****<code>name</code>: String
 ****<code>id</code>: Sting
 **<code>...</code>
+
+== logic/command ==
+* <code>id</code>: String
+* <code>dialog_type</code>: dialog type
+* <code>command</code>: String
+
+== logic/command_next ==
+* <code>id</code>: String
+* <code>dialog_type</code>: dialog type
+* <code>command</code>: String
+* <code>next</code>: NBT Compound 
+**<code>name</code>: String
+**<code>id</code>: Sting
